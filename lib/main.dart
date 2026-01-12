@@ -27,14 +27,6 @@ class MyApp extends StatelessWidget {
         SignupScreen.routeName: (_) => SignupScreen(),
         HomeScreen.name: (_) => const HomeScreen(),
       },
-    );PS C:\Users\huynh\OneDrive\Desktop\SchoolApp>    flutter run
-    Connected devices:
-    Windows (desktop) • windows • windows-x64    • Microsoft Windows [Version 10.0.26200.7462]
-    Edge (web)        • edge    • web-javascript • Microsoft Edge 143.0.3650.139
-    [1]: Windows (windows)
-    [2]: Edge (edge)
-    Please choose one (or "q" to quit): 1
-    Launching lib\main.dart on Windows in debug mode...
-    Error: Unable to find suitable Visual Studio toolchain. Please run `flutter doctor` for more details.
+    );
   }
 }
